@@ -1,0 +1,116 @@
+.dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.dashboard-loading {
+  text-align: center;
+  padding: 48px;
+  color: var(--text-muted);
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-badge {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.dashboard-error {
+  background: rgba(248, 81, 73, 0.15);
+  color: var(--danger);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.dashboard-section {
+  margin-bottom: 24px;
+}
+
+.dashboard-section h2 {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+}
+
+.dashboard-section h3 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.revenue-total {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+.revenue-total strong {
+  color: var(--success);
+}
+
+.revenue-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.revenue-form input {
+  width: auto;
+  min-width: 120px;
+}
+
+.revenue-form input[type="number"] {
+  width: 120px;
+}
+
+.revenue-form input[type="text"] {
+  flex: 1;
+  min-width: 160px;
+}
+
+.chart-wrap {
+  margin: 24px 0;
+}
+
+.shift-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.shift-form input {
+  width: auto;
+  min-width: 100px;
+}
+
+.shift-form input:first-child {
+  min-width: 160px;
+}
+
+button.small {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  margin-right: 8px;
+}

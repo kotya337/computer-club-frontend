@@ -1,0 +1,236 @@
+.pc-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.pc-search {
+  width: 280px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+}
+
+.pc-pills {
+  display: flex;
+  gap: 8px;
+}
+
+.pc-pills button {
+  padding: 8px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.pc-pills button:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+
+.pc-pills button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.pc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.pc-card {
+  background: #fff;
+  color: #1a1d24;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+}
+
+.pc-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.pc-card-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.pc-card-status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.pc-card .status-free {
+  background: rgba(63, 185, 80, 0.2);
+  color: #2ea043;
+}
+
+.pc-card .status-busy {
+  background: rgba(248, 81, 73, 0.2);
+  color: #da3633;
+}
+
+.pc-card .status-repair {
+  background: rgba(211, 47, 47, 0.2);
+  color: #d32f2f;
+}
+
+.pc-card .status-off {
+  background: rgba(245, 166, 35, 0.2);
+  color: #8a5a00;
+}
+
+.pc-card-guest {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.pc-card-time {
+  color: #666;
+}
+
+.pc-card-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.pc-card .btn-open {
+  background: var(--success);
+  color: #fff;
+}
+
+.pc-card .btn-end {
+  background: var(--danger);
+  color: #fff;
+}
+
+.pc-card .btn-power {
+  background: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.pc-card-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.pc-card-secondary-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pc-card .btn-repair {
+  background: #d32f2f;
+  color: #fff;
+}
+
+.pc-card .btn-disable {
+  background: #f5a623;
+  color: #1a1d24;
+}
+
+/* Модалка выбора гостя */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 400px;
+  width: 90%;
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.modal-box h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.modal-hint {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.modal-guest-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.modal-guest-list li {
+  margin-bottom: 8px;
+}
+
+.modal-guest-btn {
+  width: 100%;
+  padding: 10px 14px;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.modal-guest-btn:hover:not(:disabled) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.modal-empty {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 12px 0;
+}
+
+.modal-close {
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.modal-close:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}

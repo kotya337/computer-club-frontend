@@ -1,0 +1,52 @@
+.tab-page {
+  max-width: 1000px;
+}
+
+.tab-title {
+  margin: 0 0 24px;
+  font-size: 1.5rem;
+}
+
+.tab-loading {
+  text-align: center;
+  padding: 48px;
+  color: var(--text-muted);
+}
+
+.overview-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.overview-card {
+  padding: 20px;
+}
+
+.overview-card-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.overview-card-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.overview-card-link {
+  font-size: 0.9rem;
+}
+
+.overview-tables {
+  display: grid;
+  gap: 24px;
+}
+
+.overview-block h2 {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+}

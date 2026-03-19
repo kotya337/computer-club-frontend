@@ -1,0 +1,145 @@
+.nexus-content {
+  max-width: 1200px;
+}
+
+.nexus-breadcrumb {
+  margin: 0 0 4px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.nexus-page-title {
+  margin: 0 0 24px;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.dashboard-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+.metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.metric-icon {
+  font-size: 1.5rem;
+  opacity: 0.8;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.metric-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 4px;
+}
+
+.metric-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.metric-sub.positive { color: var(--success); }
+.metric-sub.negative { color: var(--danger); }
+
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 800px) {
+  .dashboard-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nexus-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.nexus-card h3 {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.events-card h3 {
+  margin-bottom: 12px;
+}
+
+.events-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.event-item:last-child {
+  border-bottom: none;
+}
+
+.event-tag {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  text-transform: lowercase;
+}
+
+.event-process { color: var(--accent); }
+.event-process .event-tag { background: rgba(88, 166, 255, 0.2); color: var(--accent); }
+.event-booking .event-tag { background: rgba(63, 185, 80, 0.2); color: var(--success); }
+.event-equipment .event-tag { background: rgba(210, 153, 34, 0.25); color: #d29922; }
+.event-error .event-tag { background: rgba(248, 81, 73, 0.2); color: var(--danger); }
+.event-technical .event-tag { background: rgba(163, 113, 247, 0.2); color: #a371f7; }
+
+.event-text {
+  flex: 1;
+  color: var(--text);
+}
+
+.event-time {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}

@@ -1,0 +1,84 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background:
+    radial-gradient(900px 500px at 20% 10%, rgba(88, 166, 255, 0.25), transparent 60%),
+    radial-gradient(700px 420px at 90% 30%, rgba(63, 185, 80, 0.12), transparent 55%),
+    var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 24px;
+  backdrop-filter: blur(6px);
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.login-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), rgba(88, 166, 255, 0.55));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.login-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.login-subtitle {
+  color: var(--text-muted);
+  margin: 2px 0 0;
+  font-size: 0.95rem;
+}
+
+.login-card form label {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.login-card form label:last-of-type {
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  margin-top: 6px;
+}
+
+.login-error {
+  background: rgba(248, 81, 73, 0.15);
+  color: var(--danger);
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+}
+
+.login-footnote {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+}

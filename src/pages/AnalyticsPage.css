@@ -1,0 +1,67 @@
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.chart-card.wide {
+  grid-column: span 2;
+}
+
+.top-guests ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.top-guests li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.top-num {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.top-name {
+  flex: 1;
+}
+
+.top-sum {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.metric-small .metric-big {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 8px;
+}
+
+.metric-small .metric-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+@media (max-width: 800px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+  .chart-card.wide {
+    grid-column: span 1;
+  }
+}
